@@ -1,7 +1,7 @@
-
 <!DOCTYPE html>
 <html lang="bn">
 <head>
+<link rel="manifest" href="./manifest.json">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#123047">
@@ -10,7 +10,14 @@
 <title>Bengal Rise | Bike & Flat Rental</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#f4f7fa;color:#123047}
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+ navigator.serviceWorker.register("./sw.js");
+ });
+}
+</script>
+ body{margin:0;font-family:Arial,sans-serif;background:#f4f7fa;color:#123047}
 header{background:#123047;color:white;padding:22px;text-align:center}
 header h1{color:#e5b85c;margin:0}
 nav{padding:14px;text-align:center;background:#fff}
