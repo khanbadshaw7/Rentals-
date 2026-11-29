@@ -1,0 +1,12 @@
+
+{
+  "name": "Bengal Rise",
+  "short_name": "Bengal Rise",
+  "description": "Bike and Flat Rental in Cox's Bazar",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#123047",
+  "theme_color": "#123047"
+}
