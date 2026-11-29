@@ -4,6 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123047">
+<meta name="description" content="Bengal Rise Bike and Flat Rental, Cox's Bazar">
+<link rel="manifest" href="./manifest.json">
 <title>Bengal Rise | Bike & Flat Rental</title>
 <style>
 *{box-sizing:border-box}
@@ -65,5 +68,12 @@ footer{background:#123047;color:white;text-align:center;padding:25px}
 <footer>
 <p>© 2026 Bengal Rise. All Rights Reserved.</p>
 </footer>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js");
+  });
+}
+</script>
 </body>
 </html>
