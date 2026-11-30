@@ -22,7 +22,40 @@ if ("serviceWorker" in navigator) {
 style="position:fixed;bottom:20px;right:20px;background:#25D366;color:white;padding:14px 20px;border-radius:30px;text-decoration:none;font-weight:bold;z-index:9999;">
 WhatsApp Booking
 </a>
- body{margin:0;font-family:Arial,sans-serif;background:#f4f7fa;color:#123047}
+ 
+<section style="padding:20px;background:#f4f7fa;border-radius:15px;margin:20px;">
+<h2 style="text-align:center;color:#123047;">Bengal Rise Booking</h2>
+
+<form onsubmit="sendBooking(event)">
+<input id="customer" placeholder="আপনার নাম" required style="width:100%;padding:12px;margin:7px 0;">
+<input id="phone" placeholder="মোবাইল নম্বর" required style="width:100%;padding:12px;margin:7px 0;">
+
+<select id="service" style="width:100%;padding:12px;margin:7px 0;">
+<option>Bike Rental</option>
+<option>Flat Rental</option>
+</select>
+
+<input id="date" type="date" required style="width:100%;padding:12px;margin:7px 0;">
+
+<textarea id="details" placeholder="বিস্তারিত লিখুন" style="width:100%;padding:12px;margin:7px 0;"></textarea>
+
+<button type="submit" style="width:100%;padding:14px;background:#25D366;color:white;border:0;border-radius:8px;">WhatsApp Booking পাঠান</button>
+</form>
+</section>
+
+<script>
+function sendBooking(e){
+e.preventDefault();
+let msg = "Bengal Rise Booking%0A"
++"নাম: "+encodeURIComponent(document.getElementById('customer').value)
++"%0Aমোবাইল: "+encodeURIComponent(document.getElementById('phone').value)
++"%0Aসার্ভিস: "+encodeURIComponent(document.getElementById('service').value)
++"%0Aতারিখ: "+encodeURIComponent(document.getElementById('date').value)
++"%0Aবিস্তারিত: "+encodeURIComponent(document.getElementById('details').value);
+window.open("https://wa.me/8801317663370?text="+msg,"_blank");
+}
+</script>
+body{margin:0;font-family:Arial,sans-serif;background:#f4f7fa;color:#123047}
 header{background:#123047;color:white;padding:22px;text-align:center}
 header h1{color:#e5b85c;margin:0}
 nav{padding:14px;text-align:center;background:#fff}
